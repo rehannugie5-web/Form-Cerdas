@@ -4,5 +4,5 @@ pluginManagement {
 dependencyResolutionManagement {
     repositories { google(); mavenCentral() }
 }
-rootProject.name = "FormPintar"
+rootProject.name = "Form Cerdas"
 include(":app")
